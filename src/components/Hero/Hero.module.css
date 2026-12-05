@@ -1,0 +1,61 @@
+.hero {
+  background: var(--color-cream);
+}
+
+.inner {
+  display: grid;
+  gap: 24px;
+  padding-block: 30px 40px;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-teal);
+}
+
+.title {
+  max-width: 8em;
+  font-size: var(--text-h1);
+  line-height: 1.25;
+  color: var(--color-navy);
+}
+
+.body {
+  max-width: 18.75em;
+  margin-block: 22px 26px;
+  color: var(--color-muted);
+}
+
+.image {
+  width: 100%;
+  border-radius: 12px;
+}
+
+@media (min-width: 48rem) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 44%);
+    align-items: start;
+    gap: 24px;
+    padding-block: 30px 64px;
+  }
+
+  .title {
+    font-size: 3rem;
+    line-height: 1.2;
+  }
+
+  .image {
+    margin-top: 15px;
+  }
+}
+
+@media (min-width: 64rem) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 510px);
+    gap: 48px;
+    min-height: 420px;
+  }
+}

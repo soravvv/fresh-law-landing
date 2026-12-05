@@ -1,0 +1,98 @@
+/* Design tokens from CONTENT_AND_DESIGN.txt plus a small global reset. */
+:root {
+  --color-navy: #19364b;
+  --color-teal: #176d69;
+  --color-teal-dark: #115552;
+  --color-cream: #f4f1e9;
+  --color-text: #263e4d;
+  --color-muted: #526674;
+  --color-white: #fff;
+  --color-accent: #c7a46b;
+  --color-card: #edf3f2;
+  --color-footer-note: #e4e8e7;
+  --color-border: #7a8b96;
+  --color-error: #b42318;
+
+  --font-sans: Arial, "Helvetica Neue", Helvetica, system-ui, sans-serif;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-label: 0.9375rem;
+  --text-heading: 1.6875rem;
+  --text-h1: 2.25rem;
+
+  --content-max: 1160px;
+  --page-pad: 20px;
+  --header-height: 80px;
+  --gap-card: 16px;
+  --control-height: 43px;
+  --button-height: 46px;
+  --radius-card: 10px;
+  --radius-button: 6px;
+  --radius-control: 5px;
+  --focus-ring: 3px solid var(--color-navy);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --page-pad: 48px;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --text-h1: 3rem;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 8px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-white);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
